@@ -6,7 +6,7 @@ import math
 from sort import *
 
 # Initialization and variable naming
-model = YOLO("path/to/yolov8l.pt")
+model = YOLO("yolov8l.pt")
 vid = cv.VideoCapture("assets/traffic_cam.mp4")
 
 class_names = ["person", "bicycle", "car", "motorbike", "aeroplane", "bus", "train", "truck", "boat",
